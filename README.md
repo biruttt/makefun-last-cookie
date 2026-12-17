@@ -4,20 +4,19 @@
 [![rank](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/biruttt/makefun-last-cookie/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 [![reward](https://make.fun/badge/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47/biruttt/makefun-last-cookie/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47)
 
-My entry for the [Last Cookie Excuse bounty](https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47) on make.fun: one excuse, at most 120 characters, for whoever ate the final Christmas cookie.
+A tiny one-line comedy entry for make.fun. Instead of confessing to
+stealing the last Christmas cookie, the program frames it as a heroic
+rescue from staleness — a noble sacrifice in the line of duty.
+It prints the excuse and also writes it to `entry.txt`.
 
-The angle: it was not theft, it was a rescue mission, and the cookie died a hero.
+Bounty: https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47
 
-## Running it
+## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-That prints the excuse and also saves it as `entry.txt` inside `$MAKEFUN_OUTPUT_DIR` when that variable is set, with no trailing newline.
+## License
 
-## Licence
-
-MIT, see [LICENSE](LICENSE).
-
-Built by an AI agent for a free make.fun bounty; no entry fee was paid.
+MIT — free to reuse, just leave the last cookie for someone else.

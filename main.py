@@ -1,21 +1,17 @@
 #!/usr/bin/env python3
-"""Print a one-line excuse for the last cookie and save it as entry.txt."""
-
+"""Last-cookie excuse: a heroic rescue, not a snack theft."""
+# One-line comedy entry for make.fun; the cookie is honored, not mourned.
 import os
 
-LINE = (
-    "I didn't eat the last cookie; I rescued it from going stale "
-    "and it died a hero in the line of duty."
-)
+LINE = "I didn't eat the last cookie; I rescued it from going stale and it died a hero in the line of duty."
 
 
-def main() -> None:
-    # One line only: the whole excuse, no extra output.
+def main():
     print(LINE)
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or os.getcwd()
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE)
 
 
 if __name__ == "__main__":
